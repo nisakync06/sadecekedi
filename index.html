@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kedi Dünyası</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fff8ed;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        nav {
+            background-color: #5c3d2e;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: bold;
+        }
+
+        header {
+            text-align: center;
+            padding: 50px 20px;
+            background-color: #f5d8a8;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 42px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            margin-bottom: 45px;
+        }
+
+        h2 {
+            color: #7a4b32;
+            border-bottom: 2px solid #dfb98b;
+            padding-bottom: 8px;
+        }
+
+        .cat-list {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .cat-card {
+            background-color: white;
+            border: 1px solid #dfc7a7;
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        }
+
+        .cat-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .cat-card h3 {
+            margin: 12px 0 5px;
+        }
+
+        ul {
+            background-color: white;
+            border-radius: 8px;
+            padding: 20px 40px;
+        }
+
+        footer {
+            background-color: #5c3d2e;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        @media (max-width: 700px) {
+            .cat-list {
+                grid-template-columns: 1fr;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px 8px;
+            }
+
+            header h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="#hakkinda">Hakkında</a>
+        <a href="#turler">Popüler Kediler</a>
+        <a href="#bakim">Bakım</a>
+    </nav>
+
+    <header>
+        <h1>🐾 Kedi Dünyası</h1>
+        <p>Sevimli dostlarımız hakkında kısa ve eğlenceli bilgiler</p>
+    </header>
+
+    <main class="container">
+        <section id="hakkinda">
+            <h2>Kediler Hakkında</h2>
+            <p>
+                Kediler, binlerce yıldır insanlarla yaşayan bağımsız ve meraklı hayvanlardır.
+                Sessiz hareketleri, çevik bedenleri ve özel mırıldama sesleriyle bilinirler.
+            </p>
+        </section>
+
+        <section id="turler">
+            <h2>Popüler Kedi Türleri</h2>
+            <div class="cat-list">
+                <article class="cat-card">
+                    <img src="https://images.unsplash.com/photo-1574158622682-e40e69881006?auto=format&fit=crop&w=600&q=80"
+                         alt="Tekir kedi">
+                    <h3>Tekir</h3>
+                    <p>Enerjik, oyuncu ve arkadaş canlısıdır.</p>
+                </article>
+
+                <article class="cat-card">
+                    <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=600&q=80"
+                         alt="Turuncu kedi">
+                    <h3>Turuncu</h3>
+                    <p>Sosyal, meraklı ve sevecen olabilir.</p>
+                </article>
+
+                <article class="cat-card">
+                    <img src="https://images.unsplash.com/photo-1495360010541-f48722b34f7d?auto=format&fit=crop&w=600&q=80"
+                         alt="Uyuyan kedi">
+                    <h3>Ev Kedisi</h3>
+                    <p>Her eve uyum sağlayabilen değerli dosttur.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="bakim">
+            <h2>Temel Bakım İpuçları</h2>
+            <ul>
+                <li>Temiz ve her zaman dolu su kabı bulundurun.</li>
+                <li>Kedinizin yaşına uygun kaliteli mama verin.</li>
+                <li>Tırmalama tahtası ve oyuncularla düzenli oyun oynayın.</li>
+                <li>Tuvalet alanını temiz tutun.</li>
+                <li>Yıllık veteriner kontrollerini aksatmayın.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>🐱 Kedilerin dünyasında iyi günler!</p>
+    </footer>
+</body>
+</html>
